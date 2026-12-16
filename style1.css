@@ -1,0 +1,292 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: whitesmoke;
+  color: black;
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+.page-container {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.page-header {
+  text-align: center;
+  margin: 35px 0;
+}
+
+.subtitle {
+  color: rebeccapurple;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+h1 {
+  font-size: 34px;
+  color: firebrick;
+  margin-bottom: 12px;
+}
+
+.description {
+  font-size: 15px;
+}
+
+.form-card,
+.table-card {
+  background-color: white;
+  padding: 30px;
+  border: 1px solid #e6eaf1;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  margin: 28px 0;
+  border-radius: 10px;
+}
+
+.section-heading {
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.section-heading p {
+  font-size: 14px;
+  color: #0059ff;
+}
+
+.form-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+}
+
+.form-grp {
+  flex: 1 1 calc(50% - 22px);
+  min-width: 240px;
+  display: flex;
+  flex-direction: column;
+}
+
+.full-width {
+  flex-basis: 100%;
+}
+
+.form-grp > label,
+.gender-grp legend {
+  font-size: 14px;
+  font-weight: 600;
+  color: #34415a;
+  margin-bottom: 9px;
+}
+
+.gender-grp {
+  border: none;
+}
+
+.form-grp input:not([type="radio"]),
+.form-grp textarea {
+  width: 100%;
+  padding: 13px 14px;
+  font-size: 14px;
+  color: #243047;
+  background-color: #fbfbfe;
+  border: 1px solid purple;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-grp input:focus,
+.form-grp textarea:focus {
+  border-color: #000000;
+  box-shadow: 0 0 0 3px rgba(73, 105, 216, 0.12);
+}
+
+.gender-option {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  min-height: 45px;
+}
+
+.radio-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #536078;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.form-action {
+  display: flex;
+  justify-content: flex-end;
+  flex-basis: 100%;
+  margin-top: 28px;
+}
+
+.submit-btn {
+  background-color: maroon;
+  color: #ffffff;
+  border: none;
+  padding: 13px 28px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 650;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.submit-btn:hover {
+  background-color: green;
+  transform: translateY(-2px);
+}
+
+.submit-btn:active {
+  transform: translateY(0);
+}
+
+.status-Message {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #287b53;
+  text-align: right;
+}
+
+.table-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid #e7ebf2;
+  border-radius: 9px;
+}
+
+table {
+  width: 100%;
+  min-width: 950px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+thead {
+  background-color: #f0f3fb;
+}
+
+th {
+  color: #34415a;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 16px 14px;
+  white-space: nowrap;
+}
+
+td {
+  color: #59657a;
+  font-size: 13px;
+  padding: 15px 14px;
+  border-top: 1px solid #edf0f5;
+  overflow-wrap: anywhere;
+  max-width: 240px;
+}
+
+tbody tr:hover {
+  background-color: #f8faff;
+}
+
+.emptyMessage {
+  text-align: center;
+  color: #929caf;
+  font-size: 14px;
+  padding: 25px 10px;
+}
+
+.emptyMessage[hidden] {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  body {
+    padding: 30px 16px;
+  }
+
+  .page-header h1 {
+    font-size: 28px;
+  }
+
+  .form-card,
+  .table-card {
+    padding: 24px;
+  }
+
+  .form-grp {
+    flex-basis: calc(50% - 22px);
+    min-width: 200px;
+  }
+}
+
+@media (max-width: 550px) {
+  body {
+    padding: 22px 12px;
+  }
+
+  .page-header {
+    margin: 20px 0 25px;
+  }
+
+  .page-header h1 {
+    font-size: 25px;
+  }
+
+  .description {
+    font-size: 13px;
+  }
+
+  .form-card,
+  .table-card {
+    padding: 18px;
+    border-radius: 10px;
+  }
+
+  .form-grid {
+    gap: 19px;
+  }
+
+  .form-grp {
+    flex-basis: 100%;
+    min-width: 0;
+  }
+
+  .gender-option {
+    gap: 18px;
+  }
+
+  .form-action {
+    justify-content: stretch;
+  }
+
+  .submit-btn {
+    width: 100%;
+  }
+
+  .status-Message {
+    text-align: center;
+  }
+
+  .section-heading h2 {
+    font-size: 19px;
+  }
+}
